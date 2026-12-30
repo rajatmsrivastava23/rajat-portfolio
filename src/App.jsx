@@ -4,6 +4,7 @@ import About from './components/About';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Experience from './components/Experience';
+import CaseStudy from './components/CaseStudy';
 import UpcomingSkills from './components/UpcomingSkills';
 import Certifications from './components/Certifications';
 import Contact from './components/Contact';
@@ -27,6 +28,7 @@ const App = () => {
                 <About summary={summary} skills={skills} />
                 <Skills />
                 <Experience />
+                <CaseStudy />
                 <Projects />
                 <UpcomingSkills />
                 <Certifications />

@@ -7,11 +7,11 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        neonCyan: '#8b5cf6',
-        neonPurple: '#a78bfa',
-        neonGreen: '#c084fc',
-        darkBg: '#0a0014',
-        darkBlue: '#1a0b2e',
+        neonCyan: '#4a8cf7',
+        neonPurple: '#93c5fd',
+        neonGreen: '#7dd3fc',
+        darkBg: '#0b1120',
+        darkBlue: '#15213a',
       },
       fontFamily: {
         inter: ['Inter', 'sans-serif'],

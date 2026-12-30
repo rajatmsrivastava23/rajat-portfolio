@@ -3,7 +3,7 @@ body {
     font-family: 'Inter', sans-serif;
     line-height: 1.6;
     color: #e5e7eb;
-    background-color: #0a0014;
+    background-color: var(--color-darkBg, #0b1120);
 }
 
 * {

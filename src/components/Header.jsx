@@ -2,14 +2,14 @@ import React from 'react';
 
 const Header = () => {
     const headerStyle = {
-        background: `linear-gradient(rgba(26, 11, 46, 0.88), rgba(10, 0, 20, 0.93)), url(${process.env.PUBLIC_URL}/header-bg.jpg)`,
+        background: `linear-gradient(color-mix(in srgb, var(--color-darkBlue) 88%, transparent), color-mix(in srgb, var(--color-darkBg) 93%, transparent)), url(${process.env.PUBLIC_URL}/header-bg.jpg)`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
         color: '#ffffff',
         textAlign: 'center',
         padding: '24px 16px',
-        boxShadow: '0 10px 25px rgba(139, 92, 246, 0.25)',
-        borderBottom: '1px solid rgba(139, 92, 246, 0.4)',
+        boxShadow: '0 10px 25px color-mix(in srgb, var(--color-neonCyan) 25%, transparent)',
+        borderBottom: '1px solid color-mix(in srgb, var(--color-neonCyan) 40%, transparent)',
         position: 'relative'
     };
 
@@ -21,20 +21,20 @@ const Header = () => {
     };
 
     const linkStyle = {
-        color: '#a78bfa',
+        color: 'var(--color-neonPurple)',
         textDecoration: 'none',
         fontWeight: 600
     };
 
     const linkHoverStyle = {
-        color: '#c084fc'
+        color: 'var(--color-neonGreen)'
     };
 
     return (
         <header style={headerStyle}>
             <div style={containerStyle}>
-                <div style={{ position: 'relative', display: 'flex', justifyContent: 'center', alignItems: 'center', minHeight: '180px' }}>
-                    <div style={{ position: 'absolute', left: 0, top: '50%', transform: 'translateY(-50%)' }}>
+                <div className="flex-col md:flex-row gap-4 md:gap-0" style={{ position: 'relative', display: 'flex', justifyContent: 'center', alignItems: 'center', minHeight: '180px' }}>
+                    <div className="md:absolute md:left-0 md:top-1/2 md:-translate-y-1/2">
                         <img 
                             src={`${process.env.PUBLIC_URL}/Rajat_photo.jpeg`} 
                             alt="Rajat Mohan Srivastava" 
@@ -42,10 +42,10 @@ const Header = () => {
                                 width: '150px', 
                                 height: '150px', 
                                 borderRadius: '50%', 
-                                border: '4px solid #8b5cf6',
+                                border: '4px solid var(--color-neonCyan)',
                                 objectFit: 'cover',
                                 objectPosition: 'top',
-                                boxShadow: '0 8px 20px rgba(139, 92, 246, 0.45)'
+                                boxShadow: '0 8px 20px color-mix(in srgb, var(--color-neonCyan) 45%, transparent)'
                             }} 
                         />
                     </div>
@@ -61,6 +61,15 @@ const Header = () => {
                             Building multi-agent GenAI systems that turn enterprise data into grounded, automated answers
                         </p>
                         <div style={{ display: 'flex', justifyContent: 'center', gap: '10px', flexWrap: 'wrap' }}>
+                            <a
+                                href="#case-study"
+                                style={linkStyle}
+                                onMouseEnter={(e) => (e.currentTarget.style.color = linkHoverStyle.color)}
+                                onMouseLeave={(e) => (e.currentTarget.style.color = linkStyle.color)}
+                            >
+                                Case Study
+                            </a>
+                            <span style={{ color: '#cbd5e1' }}>|</span>
                             <a
                                 href="#projects"
                                 style={linkStyle}

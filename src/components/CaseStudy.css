@@ -1,0 +1,35 @@
+/* Only what utility classes cannot do: focus rings, step motion and reduced motion. */
+#case-study :focus-visible {
+    outline: 2px solid var(--color-neonGreen);
+    outline-offset: 2px;
+}
+
+#case-study svg g[role='button'] {
+    cursor: pointer;
+    outline: none;
+}
+
+#case-study svg g[role='button']:focus-visible .cs-node {
+    stroke: #ffffff;
+    stroke-width: 3;
+}
+
+#case-study .cs-step {
+    animation: cs-step-in 0.35s ease-out both;
+}
+
+@keyframes cs-step-in {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #case-study,
+    #case-study .cs-step {
+        animation: none;
+    }
+
+    #case-study * {
+        transition: none !important;
+    }
+}
