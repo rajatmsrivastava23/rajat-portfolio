@@ -5,6 +5,7 @@ const skills = [
             "Agentic AI Systems",
             "Multi-Agent Orchestration",
             "LangChain (Agents, Chains, Memory)",
+            "LangGraph",
             "LLM Integration (OpenAI GPT, Google Gemini, Qwen)",
             "Ollama (Local LLM Deployment)",
             "RAG Pipeline Design",
@@ -65,6 +66,7 @@ const skills = [
         category: "Programming & Data Engineering",
         skills: [
             "Python (Pandas, NumPy, Scikit-learn, OpenCV)",
+            "FastAPI",
             "Scripting & Automation",
             "SQL (MySQL, MS SQL Server, BigQuery)",
             "ETL/ELT Design",

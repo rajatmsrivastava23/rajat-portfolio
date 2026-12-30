@@ -2,8 +2,6 @@ import React from 'react';
 
 const UpcomingSkills = () => {
     const items = [
-        "FastAPI for AI backends",
-        "LangGraph & advanced agentic workflows",
         "Model Context Protocol (MCP) & tool-calling agents",
         "LLM evaluation & observability (LangSmith / LangFuse)",
         "Advanced computer vision (YOLO, vision-language models)",
