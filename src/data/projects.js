@@ -7,11 +7,11 @@ const projects = [
             "Designed a Retrieval-Augmented Generation (RAG) pipeline using LangChain, vector embeddings and a vector database to retrieve and synthesize insights from large volumes of historical operational data.",
             "Orchestrated multi-agent workflows that combine the LLM with live KPI feeds and ML model outputs (Random Forest / XGBoost predictions and time-series forecasts) for root-cause analysis and trend forecasting.",
             "Applied prompt engineering, chunking and context optimization to improve answer relevance and grounding in source data.",
-            "Prototyped on internal enterprise AI infrastructure (Eric AI) with locally hosted Qwen models (Ollama), keeping data private and avoiding per-token API cost, with early governance and responsible-AI controls.",
+            "Prototyped with locally hosted Qwen models (Ollama), keeping data private and avoiding per-token API cost, with early governance and responsible-AI controls.",
             "Deployed to production on Google Cloud Vertex AI as a containerized, serverless service on Cloud Run for scalable, pay-per-use hosting.",
-            "Integrated the agent directly with the PMGCP data pipeline on GCP to fetch operational KPI data at source, removing manual data extracts."
+            "Integrated the agent directly with cloud data pipelines to fetch operational KPI data at source, removing manual data extracts."
         ],
-        techStack: ["OpenAI GPT", "Google Gemini", "Qwen", "Ollama", "LangChain", "RAG", "Vector DB", "Multi-Agent Orchestration", "Google Vertex AI", "Cloud Run", "Docker", "PMGCP Pipeline", "Python", "SQL", "Power BI", "PPT/PDF automation"],
+        techStack: ["OpenAI GPT", "Google Gemini", "Qwen", "Ollama", "LangChain", "RAG", "Vector DB", "Multi-Agent Orchestration", "Google Vertex AI", "Cloud Run", "Docker", "Cloud Data Pipelines", "Python", "SQL", "Power BI", "PPT/PDF automation"],
         outcome: "Production agentic assistant on Google Cloud delivering grounded KPI answers and automated executive-ready presentations, summaries, dashboards and PDF exports, significantly reducing manual analyst effort."
     },
     {

@@ -52,7 +52,7 @@ const skills = [
             "Cloud Run (Serverless)",
             "Docker (Containerization)",
             "Kubernetes",
-            "GCP Data Pipelines (PMGCP)",
+            "GCP Data Pipelines",
             "Google BigQuery",
             "CI/CD Pipelines",
             "Model Lifecycle Management",
@@ -91,7 +91,7 @@ const skills = [
             "Lean",
             "ITIL4",
             "Jira & Confluence",
-            "SharePath Data Repositories",
+            "Shared Data Repositories",
             "Data Governance",
             "QA & Validation Frameworks"
         ]

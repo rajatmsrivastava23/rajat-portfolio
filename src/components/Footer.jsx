@@ -2,23 +2,23 @@ import React from 'react';
 
 const Footer = () => {
     const footerStyle = {
-        backgroundColor: '#1a0b2e',
-        borderTop: '1px solid rgba(139, 92, 246, 0.4)',
+        backgroundColor: 'var(--color-darkBlue)',
+        borderTop: '1px solid color-mix(in srgb, var(--color-neonCyan) 40%, transparent)',
         color: '#ffffff',
         textAlign: 'center',
         padding: '24px 16px',
         marginTop: '48px',
-        boxShadow: '0 -10px 25px rgba(139, 92, 246, 0.2)'
+        boxShadow: '0 -10px 25px color-mix(in srgb, var(--color-neonCyan) 20%, transparent)'
     };
 
     const linkStyle = {
-        color: '#a78bfa',
+        color: 'var(--color-neonPurple)',
         textDecoration: 'none',
         fontWeight: 600
     };
 
     const linkHoverStyle = {
-        color: '#c084fc'
+        color: 'var(--color-neonGreen)'
     };
 
     return (
